@@ -1,0 +1,9 @@
+# Node Modules
+#-------------------------
+node_modules/*
+logs/
+
+.env
+package-lock.json
+.DS_Store
+.vscode/settings.json

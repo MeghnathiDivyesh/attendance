@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Automatic Punch-Out Notification</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        padding: 20px;
+      }
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+      }
+      h2 {
+        color: #333;
+        text-align: center;
+      }
+      p {
+        font-size: 16px;
+        color: #555;
+        line-height: 1.5;
+      }
+      .punchout-box {
+        background-color: #007bff;
+        color: #fff;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        border-radius: 5px;
+        padding: 10px;
+        margin: 20px 0;
+      }
+      .footer {
+        text-align: center;
+        color: #888;
+        font-size: 14px;
+        margin-top: 20px;
+      }
+      .button {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #28a745;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 4px;
+        margin-top: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <h2>Automatic Punch-Out Notification</h2>
+      <p>Hi <%= name || 'User' %>,</p>
+      <p>
+        You were automatically punched out on <strong><%= punchOutTime %></strong> because your punch-out was not
+        recorded.
+      </p>
+
+      <div class="punchout-box">Punch-Out Time: <%= punchOutTime %></div>
+
+      <p>If you believe this is a mistake, please contact your HR or Attendance Team immediately.</p>
+
+      <div class="footer">
+        <p>Thank you,<br />Attendance App Team</p>
+      </div>
+    </div>
+  </body>
+</html>
